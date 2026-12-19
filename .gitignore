@@ -1,0 +1,9 @@
+node_modules/
+dist/
+# Cisco lecture slides: copyrighted, never commit
+reference/
+*.pdf
+*.local
+.DS_Store
+*.log
+.claude/settings.local.json
